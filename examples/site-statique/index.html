@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Modèle gratuit de site statique responsive, avec recherche locale et sans dépendance externe.">
+  <title>Le carnet de l’atelier — modèle statique</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Le carnet de l’atelier, accueil">Carnet<span>.</span></a>
+    <nav aria-label="Navigation principale">
+      <a href="#fiches">Explorer</a>
+      <a href="#apropos">À propos</a>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" aria-labelledby="titre-principal">
+      <p class="eyebrow">MODÈLE DE SITE STATIQUE · GRATUIT</p>
+      <h1 id="titre-principal">Des idées claires.<br><span>Un site à vous.</span></h1>
+      <p class="lead">Un point de départ léger pour présenter des projets, des notes et des ressources — sans compte ni service externe.</p>
+      <a class="primary-link" href="#fiches">Explorer les fiches <span aria-hidden="true">↓</span></a>
+      <p class="privacy-note">Exemple local : aucun formulaire, paiement, cookie ou envoi de données.</p>
+    </section>
+
+    <section id="fiches" class="directory" aria-labelledby="titre-fiches">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">LE CARNET</p>
+          <h2 id="titre-fiches">Fiches de démonstration</h2>
+        </div>
+        <span class="sample-label">CONTENU FICTIF</span>
+      </div>
+      <div class="search-panel">
+        <label for="recherche">Rechercher dans les fiches</label>
+        <div class="search-row">
+          <input id="recherche" type="search" autocomplete="off" placeholder="Ex. jardin, dessin…" aria-describedby="aide-recherche">
+          <button id="effacer" type="button" disabled>Effacer</button>
+        </div>
+        <p id="aide-recherche" class="search-help">La recherche ignore les accents et ne transmet rien.</p>
+        <p id="compteur" class="result-count" role="status" aria-live="polite"></p>
+      </div>
+      <p id="aucun-resultat" class="empty-state" hidden>Aucune fiche ne correspond. Essayez un autre mot.</p>
+      <div class="card-grid">
+        <article class="card" data-site-item data-search="jardin semer balcon saison récolte">
+          <p class="card-number">01 / JARDIN</p>
+          <h3>Un balcon à cultiver</h3>
+          <p>Notes fictives pour organiser quelques plantes selon la saison et l’espace disponible.</p>
+          <span class="card-link">Lire la fiche <span aria-hidden="true">↗</span></span>
+        </article>
+        <article class="card" data-site-item data-search="dessin couleur croquis carnet">
+          <p class="card-number">02 / CRÉATION</p>
+          <h3>Le carnet de croquis</h3>
+          <p>Une petite collection d’idées de dessin et d’exercices à adapter à son rythme.</p>
+          <span class="card-link">Lire la fiche <span aria-hidden="true">↗</span></span>
+        </article>
+        <article class="card" data-site-item data-search="atelier papier recyclage fabrication">
+          <p class="card-number">03 / ATELIER</p>
+          <h3>Fabriquer du papier</h3>
+          <p>Un aperçu illustratif du matériel, des étapes et des précautions d’un atelier papier.</p>
+          <span class="card-link">Lire la fiche <span aria-hidden="true">↗</span></span>
+        </article>
+      </div>
+    </section>
+
+    <section id="apropos" class="about" aria-labelledby="titre-apropos">
+      <p class="eyebrow">SIMPLE PAR CHOIX</p>
+      <h2 id="titre-apropos">Le site reste à vous.</h2>
+      <p>HTML, CSS et JavaScript standards. Le contenu et la recherche restent dans votre navigateur; aucune bibliothèque distante n’est chargée.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Modèle pédagogique libre à adapter.</span>
+    <a href="README.md">Mode d’emploi</a>
+  </footer>
+</body>
+</html>

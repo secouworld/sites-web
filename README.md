@@ -7,21 +7,22 @@
 ## Description
 Projets logiciels pour la création et la gestion de sites web.
 
-## Domaines / Métiers / Consoles concernés
-- Constructeurs de sites
-- hébergement et CMS
+## Exemple fonctionnel
 
-## Fonctionnalités prévues
-- Pages, contenus et gestion de site
+`examples/site-statique/` contient un mini-site français responsive sans dépendance externe : navigation accessible, trois fiches de démonstration et recherche locale insensible aux accents. Le navigateur ne contacte aucun service et aucune donnée n’est envoyée ou enregistrée.
 
-## Structure du dépôt
-- `docs/` : documentation associée
-- `src/` : squelette du code principal (Logiciel)
-- `scripts/` : squelette utilitaire (Utilitaires)
-- `assets/` : emplacement de ressources (Autre)
+Lancer depuis ce dossier avec `python -m http.server 8000`, puis ouvrir `http://localhost:8000/`. Ce serveur simple est destiné au test local, pas à l’hébergement de production.
 
-## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+Le guide [`docs/DEMARRAGE-SITE-STATIQUE.md`](docs/DEMARRAGE-SITE-STATIQUE.md) explique la prévisualisation gratuite et renvoie à la documentation officielle de GitHub Pages.
+
+Tester la recherche avec Node.js, sans installer de paquet : `node --test tests/app.test.cjs`.
+
+## Ressources
+
+- [`RESSOURCES.md`](RESSOURCES.md) — générateurs open source vérifiés (Hugo et MkDocs) et limites de coût.
+- [`examples/site-statique/README.md`](examples/site-statique/README.md) — modifier le modèle et le lancer.
+
+Le dépôt fournit un modèle pédagogique, pas un service d’hébergement, un système de gestion de contenu, un formulaire de collecte ni une garantie de sécurité pour un site de production.
 
 ## Classement et suivi
 
